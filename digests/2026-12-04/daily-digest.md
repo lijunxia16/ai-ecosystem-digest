@@ -48,44 +48,44 @@
 *中文 — 提取社区高热讨论并观察情绪。*
 
 ### Highlights | 重点速览
-1. **MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model**  
-   - **EN:** HN discussion: MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model  
-   - **中文：** Hacker News 热议：MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model  
-   - **Link | 原文：** [https://github.com/MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4)  
+1. **Qwen4-35B-A3B**  
+   - **EN:** HN discussion: Qwen4-35B-A3B  
+   - **中文：** Hacker News 热议：Qwen4-35B-A3B  
+   - **Link | 原文：** [https://huggingface.co/Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)  
    - **Tone | 语气:** Neutral / 中性
 
-2. **Redmond WA Police secretly implemented AI mass surveillance**  
-   - **EN:** HN discussion: Redmond WA Police secretly implemented AI mass surveillance  
-   - **中文：** Hacker News 热议：Redmond WA Police secretly implemented AI mass surveillance  
-   - **Link | 原文：** [https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/](https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/)  
+2. **I quit big tech to build with AI**  
+   - **EN:** HN discussion: I quit big tech to build with AI  
+   - **中文：** Hacker News 热议：I quit big tech to build with AI  
+   - **Link | 原文：** [https://drawsolve.com/blog/building-with-ai](https://drawsolve.com/blog/building-with-ai)  
    - **Tone | 语气:** Neutral / 中性
 
-3. **Goldman Sachs is seeing the first signs of AI taking American jobs**  
-   - **EN:** HN discussion: Goldman Sachs is seeing the first signs of AI taking American jobs  
-   - **中文：** Hacker News 热议：Goldman Sachs is seeing the first signs of AI taking American jobs  
-   - **Link | 原文：** [https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html](https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html)  
+3. **OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"**  
+   - **EN:** HN discussion: OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"  
+   - **中文：** Hacker News 热议：OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"  
+   - **Link | 原文：** [https://futurism.com/artificial-intelligence/openai-financial-trouble](https://futurism.com/artificial-intelligence/openai-financial-trouble)  
    - **Tone | 语气:** Neutral / 中性
 
-4. **Flux 3.1 Image**  
-   - **EN:** HN discussion: Flux 3.1 Image  
-   - **中文：** Hacker News 热议：Flux 3.1 Image  
-   - **Link | 原文：** [https://bfl.ai/blog/flux-3-1](https://bfl.ai/blog/flux-3-1)  
+4. **Intellectual Debt After Generative AI**  
+   - **EN:** HN discussion: Intellectual Debt After Generative AI  
+   - **中文：** Hacker News 热议：Intellectual Debt After Generative AI  
+   - **Link | 原文：** [https://www.noemamag.com/intellectual-debt-after-generative-ai/](https://www.noemamag.com/intellectual-debt-after-generative-ai/)  
    - **Tone | 语气:** Neutral / 中性
 
-5. **Frontier AI has found a classical attack on elliptic curve discrete log**  
-   - **EN:** HN discussion: Frontier AI has found a classical attack on elliptic curve discrete log  
-   - **中文：** Hacker News 热议：Frontier AI has found a classical attack on elliptic curve discrete log  
-   - **Link | 原文：** [https://twitter.com/drakefjustin/status/2128545577956782355](https://twitter.com/drakefjustin/status/2128545577956782355)  
+5. **Qwen4 35B A3B – Artificial Analysis**  
+   - **EN:** HN discussion: Qwen4 35B A3B – Artificial Analysis  
+   - **中文：** Hacker News 热议：Qwen4 35B A3B – Artificial Analysis  
+   - **Link | 原文：** [https://artificialanalysis.ai/models/qwen4-35b-a3b](https://artificialanalysis.ai/models/qwen4-35b-a3b)  
    - **Tone | 语气:** Neutral / 中性
 
 ### More | 更多条目
-- [Ask HN: What would happen if AI companys monetize their math research?](https://news.ycombinator.com/item?id=50749677) — *Hacker News 热议：Ask HN: What would happen if AI companys monetize their math rese* / *HN discussion: Ask HN: What would happen if AI companys monetize their math rese*
-- [World's largest wildlife crossing–over California Highway 101–opened y](https://www.washingtonpost.com/nation/2026/12/02/worlds-largest-wildlife-crossing-aims-improve-dating-lives-cougars/) — *Hacker News 热议：World's largest wildlife crossing–over California Highway 101–ope* / *HN discussion: World's largest wildlife crossing–over California Highway 101–ope*
-- [Bitcoin drops to 2 year low after NSA warns AI discoveries threaten cr](https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography) — *Hacker News 热议：Bitcoin drops to 2 year low after NSA warns AI discoveries threat* / *HN discussion: Bitcoin drops to 2 year low after NSA warns AI discoveries threat*
-- [Tesla scraps AI4.5 chip over memory bandwidth issues](https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/) — *Hacker News 热议：Tesla scraps AI4.5 chip over memory bandwidth issues* / *HN discussion: Tesla scraps AI4.5 chip over memory bandwidth issues*
-- [Sans AI is a font to use on websites that AI crawlers can't read](https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai) — *Hacker News 热议：Sans AI is a font to use on websites that AI crawlers can't read* / *HN discussion: Sans AI is a font to use on websites that AI crawlers can't read*
-- [Try Pillowfort, an experimental game creation tool built with game cre](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/) — *Hacker News 热议：Try Pillowfort, an experimental game creation tool built with gam* / *HN discussion: Try Pillowfort, an experimental game creation tool built with gam*
-- [Ask HN: What are you using for an IDE these days?](https://news.ycombinator.com/item?id=50752017) — *Hacker News 热议：Ask HN: What are you using for an IDE these days?* / *HN discussion: Ask HN: What are you using for an IDE these days?*
+- [Silicon Valley, is this your king?](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress) — *Hacker News 热议：Silicon Valley, is this your king?* / *HN discussion: Silicon Valley, is this your king?*
+- [DoorDash says customer data was accessed in AI-assisted cybersecurity ](https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175) — *Hacker News 热议：DoorDash says customer data was accessed in AI-assisted cybersecu* / *HN discussion: DoorDash says customer data was accessed in AI-assisted cybersecu*
+- [Why Salesforce stopped reporting AI revenue](https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue) — *Hacker News 热议：Why Salesforce stopped reporting AI revenue* / *HN discussion: Why Salesforce stopped reporting AI revenue*
+- [Tell HN: This Quarter saw the highest 'Who Wants To Be Hired' comments](https://news.ycombinator.com/item?id=50756320) — *Hacker News 热议：Tell HN: This Quarter saw the highest 'Who Wants To Be Hired' com* / *HN discussion: Tell HN: This Quarter saw the highest 'Who Wants To Be Hired' com*
+- [NSA Asks AI Labs to Please Stop Trying to Break Cryptography](https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817) — *Hacker News 热议：NSA Asks AI Labs to Please Stop Trying to Break Cryptography* / *HN discussion: NSA Asks AI Labs to Please Stop Trying to Break Cryptography*
+- [AI is upending everything we knew about data security](https://www.rnz.co.nz/news/world/2995197/don-t-panic-but-this-is-not-a-drill-ai-is-upending-everything-we-knew-about-data-security) — *Hacker News 热议：AI is upending everything we knew about data security* / *HN discussion: AI is upending everything we knew about data security*
+- [Ergo (Day 0) on Modelplane: Out of the Box, at InferenceX Speed](https://modelplane.ai/blog/muse-and-ergo-on-spot-b300) — *Hacker News 热议：Ergo (Day 0) on Modelplane: Out of the Box, at InferenceX Speed* / *HN discussion: Ergo (Day 0) on Modelplane: Out of the Box, at InferenceX Speed*
 
 
 ---

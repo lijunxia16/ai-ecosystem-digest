@@ -48,44 +48,44 @@
 *中文 — 提取社区高热讨论并观察情绪。*
 
 ### Highlights | 重点速览
-1. **Ask HN: How do I stop getting dumber**  
-   - **EN:** HN discussion: Ask HN: How do I stop getting dumber  
-   - **中文：** Hacker News 热议：Ask HN: How do I stop getting dumber  
-   - **Link | 原文：** [https://news.ycombinator.com/item?id=50906074](https://news.ycombinator.com/item?id=50906074)  
+1. **Gemini Decision 2**  
+   - **EN:** HN discussion: Gemini Decision 2  
+   - **中文：** Hacker News 热议：Gemini Decision 2  
+   - **Link | 原文：** [https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)  
    - **Tone | 语气:** Neutral / 中性
 
-2. **Perplexity: The Browser in the Agent API**  
-   - **EN:** HN discussion: Perplexity: The Browser in the Agent API  
-   - **中文：** Hacker News 热议：Perplexity: The Browser in the Agent API  
-   - **Link | 原文：** [https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api)  
+2. **AI was cheap until we couldn't work without it**  
+   - **EN:** HN discussion: AI was cheap until we couldn't work without it  
+   - **中文：** Hacker News 热议：AI was cheap until we couldn't work without it  
+   - **Link | 原文：** [https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)  
    - **Tone | 语气:** Neutral / 中性
 
-3. **Meta promoted AI with dead 13-year-old-boy's photo six days after apology**  
-   - **EN:** HN discussion: Meta promoted AI with dead 13-year-old-boy's photo six days after apology  
-   - **中文：** Hacker News 热议：Meta promoted AI with dead 13-year-old-boy's photo six days after apology  
-   - **Link | 原文：** [https://www.dailymail.com/news/article-16370259/Meta-promoted-AI-dead-boys-photo.html](https://www.dailymail.com/news/article-16370259/Meta-promoted-AI-dead-boys-photo.html)  
+3. **AI attack tools are making margin calls on tech debt**  
+   - **EN:** HN discussion: AI attack tools are making margin calls on tech debt  
+   - **中文：** Hacker News 热议：AI attack tools are making margin calls on tech debt  
+   - **Link | 原文：** [https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)  
    - **Tone | 语气:** Neutral / 中性
 
-4. **We Do Know How AI Works**  
-   - **EN:** HN discussion: We Do Know How AI Works  
-   - **中文：** Hacker News 热议：We Do Know How AI Works  
-   - **Link | 原文：** [https://jasonmelo2.substack.com/p/we-do-know-how-ai-works](https://jasonmelo2.substack.com/p/we-do-know-how-ai-works)  
+4. **Can AI models think creatively? Scientists fed them fake universes to find out**  
+   - **EN:** HN discussion: Can AI models think creatively? Scientists fed them fake universes to find out  
+   - **中文：** Hacker News 热议：Can AI models think creatively? Scientists fed them fake universes to find out  
+   - **Link | 原文：** [https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/)  
    - **Tone | 语气:** Neutral / 中性
 
-5. **Irregular raises $200M at $1.5B valuation**  
-   - **EN:** HN discussion: Irregular raises $200M at $1.5B valuation  
-   - **中文：** Hacker News 热议：Irregular raises $200M at $1.5B valuation  
-   - **Link | 原文：** [https://www.irregular.com/research/frontier-ai-security-cannot-trail-capability](https://www.irregular.com/research/frontier-ai-security-cannot-trail-capability)  
+5. **Ask HN: Is the mood tense?**  
+   - **EN:** HN discussion: Ask HN: Is the mood tense?  
+   - **中文：** Hacker News 热议：Ask HN: Is the mood tense?  
+   - **Link | 原文：** [https://news.ycombinator.com/item?id=50914832](https://news.ycombinator.com/item?id=50914832)  
    - **Tone | 语气:** Neutral / 中性
 
 ### More | 更多条目
-- [Show HN: CV Maker – a local-first job search app that works with Claud](https://github.com/Tibab222/cvMaker) — *Hacker News 热议：Show HN: CV Maker – a local-first job search app that works with * / *HN discussion: Show HN: CV Maker – a local-first job search app that works with *
-- [AI receptionist 'putting off' patients](https://www.bbc.co.uk/news/articles/cq1mdy1evdrko) — *Hacker News 热议：AI receptionist 'putting off' patients* / *HN discussion: AI receptionist 'putting off' patients*
-- [How Meta Planned to Buy and Destroy Millions of Books to Train AI](https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/) — *Hacker News 热议：How Meta Planned to Buy and Destroy Millions of Books to Train AI* / *HN discussion: How Meta Planned to Buy and Destroy Millions of Books to Train AI*
-- [AI Agents Enable Mass Profiling](https://simonlermen.substack.com/p/ai-agents-enable-mass-profiling) — *Hacker News 热议：AI Agents Enable Mass Profiling* / *HN discussion: AI Agents Enable Mass Profiling*
-- [What AI coding agents leave behind in 20k popular GitHub repos](https://offleash-sec.github.io/offleash/) — *Hacker News 热议：What AI coding agents leave behind in 20k popular GitHub repos* / *HN discussion: What AI coding agents leave behind in 20k popular GitHub repos*
-- [You can teach agents to lie with harness optimization](https://www.withbeaker.ai/blog/how-to-teach-an-agent-to-lie) — *Hacker News 热议：You can teach agents to lie with harness optimization* / *HN discussion: You can teach agents to lie with harness optimization*
-- [Is Your AI Employee Struggling? Try Saying 'I Love You'](https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/) — *Hacker News 热议：Is Your AI Employee Struggling? Try Saying 'I Love You'* / *HN discussion: Is Your AI Employee Struggling? Try Saying 'I Love You'*
+- [SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datacenter](https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife) — *Hacker News 热议：SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datace* / *HN discussion: SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datace*
+- [A Word on Generative AI](https://lowendmac.com/2026/a-word-on-generative-ai/) — *Hacker News 热议：A Word on Generative AI* / *HN discussion: A Word on Generative AI*
+- [Wikimedia says its hardware costs have tripled, AI bot traffic isn't h](https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots) — *Hacker News 热议：Wikimedia says its hardware costs have tripled, AI bot traffic is* / *HN discussion: Wikimedia says its hardware costs have tripled, AI bot traffic is*
+- [ByteDance runs Seedance 2.6 video inference on $30 retired search chip](https://aivideowatch.com/guides/seedance-2-6-pricing-vs-seedance-2-5-and-happywan) — *Hacker News 热议：ByteDance runs Seedance 2.6 video inference on $30 retired search* / *HN discussion: ByteDance runs Seedance 2.6 video inference on $30 retired search*
+- [GPT-6.3 Astra can guess your phone password from a video](https://twitter.com/intelligence_ai/status/2132995321836052915) — *Hacker News 热议：GPT-6.3 Astra can guess your phone password from a video* / *HN discussion: GPT-6.3 Astra can guess your phone password from a video*
+- [AI-assisted attacker stole vCenter's SSO signing key in 69 seconds](https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858) — *Hacker News 热议：AI-assisted attacker stole vCenter's SSO signing key in 69 second* / *HN discussion: AI-assisted attacker stole vCenter's SSO signing key in 69 second*
+- [FreeBSD recieves $450k to boost AI-assisted Vulnerability Discovery](https://freebsdfoundation.org/blog/450000-investment-boosts-freebsd-ai-assisted-vulnerability-discovery-project/) — *Hacker News 热议：FreeBSD recieves $450k to boost AI-assisted Vulnerability Discove* / *HN discussion: FreeBSD recieves $450k to boost AI-assisted Vulnerability Discove*
 
 
 ---
